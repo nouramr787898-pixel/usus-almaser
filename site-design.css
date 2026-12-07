@@ -1,0 +1,324 @@
+/* The homepage uses a centered introduction, a single showcase band and an editorial services list. */
+.home-layout #home.hero {
+  padding-block: clamp(36px, 5vw, 72px) 0 !important;
+  background: radial-gradient(ellipse at 50% 12%, #782b3c, #380d18 72%);
+}
+
+.home-layout .hero .hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: stretch;
+  gap: clamp(18px, 3vw, 36px);
+}
+
+.home-layout .hero-content {
+  width: min(100%, 870px);
+  margin-inline: auto;
+  text-align: center;
+  color: #fff8f4;
+}
+
+.home-layout .hero .center-logo-strip {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 26px !important;
+  width: min(100%, 300px);
+}
+
+.home-layout .hero .center-logo-card {
+  width: 100% !important;
+  border-radius: 8px;
+}
+
+.home-layout #home .hero-content h1 {
+  width: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  font-size: clamp(2rem, 4.7vw, 4.45rem);
+  color: #fff8f4 !important;
+}
+
+.home-layout #home .hero-copy {
+  max-width: 66ch;
+  margin-inline: auto;
+  color: #f2e9e5 !important;
+}
+
+.home-layout .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.home-layout .hero .hero-actions > .btn {
+  width: auto;
+}
+
+.home-layout .hero .hero-actions > .btn-ghost {
+  color: #fff8f4;
+  border-color: #e3cda17d;
+}
+
+.home-layout .hero-stats {
+  width: min(100%, 820px);
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  background: #300c16;
+  border: 1px solid #e3cda150;
+  border-radius: 10px;
+}
+
+.home-layout .hero-stats .stat {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding: 13px 8px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-align: center;
+}
+
+.home-layout .hero-stats .stat + .stat {
+  border-inline-start: 1px solid #e3cda150;
+}
+
+.home-layout .hero-stats .stat strong,
+.home-layout .hero-stats .stat strong span {
+  color: #e3cda1;
+  font-size: clamp(1.05rem, 2vw, 1.5rem);
+}
+
+.home-layout .hero-stats .stat span {
+  color: #f2e9e5;
+}
+
+.home-layout .hero .management-illustration-card {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  grid-template-areas: "image badge" "image copy";
+  align-items: center;
+  column-gap: clamp(16px, 5vw, 64px);
+  padding: clamp(18px, 4vw, 42px);
+  border-radius: 18px 18px 0 0;
+  background: #f8f0e8;
+  border: 1px solid #e3cda1;
+  color: #501321;
+}
+
+.home-layout .management-illustration-card .visual-topline {
+  display: none;
+}
+
+.home-layout .management-illustration-card .visual-badge {
+  position: static;
+  grid-area: badge;
+  align-self: end;
+  justify-self: start;
+  margin: 0;
+  color: #651827;
+  background: #efe0cc;
+  border-color: #ae8a51;
+}
+
+.home-layout .management-illustration-card .management-illustration-wrap {
+  grid-area: image;
+  min-height: 0;
+  padding: 0;
+}
+
+.home-layout .management-illustration-card .management-illustration {
+  width: min(100%, 440px);
+  max-height: 290px;
+  object-fit: contain;
+}
+
+.home-layout .management-illustration-card .management-meta {
+  grid-area: copy;
+  align-self: start;
+  padding: 12px 0 0;
+  text-align: start;
+}
+
+.home-layout .management-illustration-card .management-meta h2 {
+  color: #501321 !important;
+  font-size: clamp(1.25rem, 2.5vw, 2.15rem);
+}
+
+.home-layout .management-illustration-card .management-meta p {
+  color: #634c53 !important;
+}
+
+.home-layout .services-layout,
+.home-layout .faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1.55fr);
+  align-items: start;
+  gap: clamp(22px, 5vw, 68px);
+}
+
+.home-layout :is(.services-layout, .faq-layout) > .section-heading {
+  margin-bottom: 0;
+  border-block-start: 2px solid var(--gold);
+  padding-block-start: 20px;
+}
+
+.home-layout .services-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  border-block: 1px solid var(--line);
+}
+
+.home-layout .services-grid .service-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: clamp(10px, 2vw, 22px);
+  row-gap: 6px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: clamp(14px, 2.6vw, 26px);
+}
+
+.home-layout .services-grid .service-card + .service-card {
+  border-block-start: 1px solid var(--line);
+}
+
+.home-layout .services-grid .service-card:hover {
+  transform: translateY(-3px);
+  background: var(--surface);
+}
+
+.home-layout .services-grid .service-icon {
+  grid-row: 1 / span 3;
+}
+
+.home-layout .services-grid :is(h3, p, .service-read-more) {
+  grid-column: 2;
+  margin: 0;
+}
+
+.home-layout .services-grid .service-read-more {
+  justify-self: start;
+}
+
+.home-layout #about .two-col {
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+}
+
+.home-layout #about .experience-card {
+  align-self: stretch;
+  display: grid;
+  align-content: center;
+  border-inline-start: 4px solid var(--gold);
+}
+
+.home-layout #ai-guide .section-heading,
+.home-layout #hr-seo-intro .section-heading {
+  margin: 0;
+  max-width: none;
+  padding: clamp(18px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--gold);
+  background: var(--surface);
+}
+
+.home-layout #ai-guide, .home-layout #hr-seo-intro {
+  padding-block: clamp(20px, 4vw, 54px);
+}
+
+.home-layout .faq-list {
+  margin: 0;
+  width: 100%;
+}
+
+.home-layout .faq-item {
+  border-radius: 5px;
+}
+
+.home-layout #booking .booking-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+}
+
+.article-layout .hero {
+  padding-block: clamp(26px, 5vw, 64px);
+  background: #501321;
+  border-block-end: 4px solid #b59a63;
+}
+
+.article-layout .hero-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.article-layout .hero-grid > div {
+  max-width: 850px;
+  border-inline-start: 3px solid #b59a63;
+  padding-inline-start: clamp(16px, 4vw, 44px);
+}
+
+.article-layout .hero-grid > img {
+  display: block;
+  width: min(100%, 540px);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.article-layout main > article {
+  max-width: 880px;
+  margin: clamp(20px, 5vw, 56px) auto 0;
+  border-radius: 8px;
+  border-block-start: 3px solid #b59a63;
+}
+
+.article-layout .hero .about-box {
+  margin-block-start: 30px;
+  border-inline-start: 3px solid #b59a63;
+  border-radius: 8px;
+}
+
+@media (max-width: 780px) {
+  .home-layout #home.hero {
+    padding-block-start: 24px !important;
+  }
+
+  .home-layout .hero .management-illustration-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "badge" "image" "copy";
+  }
+
+  .home-layout .management-illustration-card .management-illustration {
+    max-height: 220px;
+  }
+
+  .home-layout .services-layout,
+  .home-layout .faq-layout,
+  .home-layout #about .two-col,
+  .home-layout #booking .booking-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+html[data-theme="light"] .home-layout #home.hero {
+  background: radial-gradient(ellipse at 50% 10%, #fffdfa, #f0e2d9 80%) !important;
+}
+
+html[data-theme="light"] .home-layout #home .hero-content h1,
+html[data-theme="light"] .home-layout #home .hero-content .hero-copy,
+html[data-theme="light"] .home-layout #home .hero-content .eyebrow,
+html[data-theme="light"] .home-layout #home .hero-actions > .btn-ghost,
+html[data-theme="light"] .home-layout .site-header .brand-text strong,
+html[data-theme="light"] .home-layout .site-header .main-nav a.active {
+  color: #501321 !important;
+}
+
+@media (min-width: 781px) {
+  .home-layout .services-layout > .section-heading {
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+  }
+}

@@ -1037,8 +1037,9 @@ html[data-theme="light"].center-logo-card{
 </style>
 
 <link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="site-design.css">
 </head>
-<body>
+<body class="home-layout">
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
  <header class="site-header" id="top">
  <div class="container nav-wrap">
@@ -1051,7 +1052,12 @@ html[data-theme="light"].center-logo-card{
  </a>
  <button class="nav-toggle" aria-controls="mainNavigation" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
  <nav id="mainNavigation" class="main-nav" aria-label="التنقل الرئيسي">
- <a href="#home" data-i18n="nav.home">الرئيسية</a><a href="#about" data-i18n="nav.about">من نحن</a><a href="#services" data-i18n="nav.services">ما الذي يميزنا</a><a href="#booking" data-i18n="nav.booking">احجز استشارة</a><a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a><a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+   <a href="#home" data-i18n="nav.home">الرئيسية</a>
+   <a href="#services" data-i18n="nav.services">ما الذي يميزنا</a>
+   <a href="#about" data-i18n="nav.about">من نحن</a>
+   <a href="#booking" data-i18n="nav.booking">احجز استشارة</a>
+   <a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+   <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
  </nav>
  
  <div class="header-controls">
@@ -1075,19 +1081,21 @@ html[data-theme="light"].center-logo-card{
 
  <main id="main">
  <section class="hero section" id="home">
-<div class="center-logo-strip"><div class="center-logo-card" style="background:#fff!important;border:1.5px solid #E1D4BD!important;box-shadow:0 10px 28px rgba(0,0,0,.10)!important;">
-<img id="centerLanguageLogo" src="usus-almassar-logo.webp?v=2" alt="أسس المسار — USUS ALMASSAR" class="center-logo-img" />
-</div></div>
+
  <div class="hero-glow hero-glow-a"></div><div class="hero-glow hero-glow-b"></div>
  <div class="container hero-grid">
  <div class="hero-content reveal">
+<div class="center-logo-strip"><div class="center-logo-card" style="background:#fff!important;border:1.5px solid #E1D4BD!important;box-shadow:0 10px 28px rgba(0,0,0,.10)!important;">
+<img id="centerLanguageLogo" src="usus-almassar-logo.webp?v=2" alt="أسس المسار — USUS ALMASSAR" class="center-logo-img" />
+</div></div>
 <span class="eyebrow" data-i18n="hero.eyebrow">خبرة • تنظيم • حلول عملية</span>
  <h1 data-i18n="hero.title">خدمات الموارد البشرية والاستشارات الإدارية لتطوير كفاءة منشأتك</h1>
  <p class="hero-copy" data-i18n="hero.copy">نساعد المنشآت على تنظيم شؤون الموظفين، تطوير الإجراءات، الإشراف على <span data-i18n="tag.org">التطوير المؤسسي</span>، ومعالجة التحديات الإدارية بحلول عملية تناسب طبيعة كل منشأة.</p>
  <div class="hero-actions"><a class="btn btn-primary" href="#booking" data-i18n="hero.book">احجز استشارة</a><a class="btn btn-whatsapp" role="link" aria-disabled="true" aria-label="واتساب / WhatsApp — 00000000000" title="واتساب غير متاح مؤقتًا / WhatsApp temporarily unavailable" style="cursor:not-allowed;opacity:.7"><span class="wa-icon">●</span><span data-i18n="hero.whatsapp">واتساب</span></a><a class="btn btn-ghost" href="#services"><span data-i18n="hero.servicesCta">ما الذي يميزنا</span></a></div>
- <div class="hero-stats"><div class="stat"><strong><span data-i18n="hero.stat1.num">20+</span></strong><span><span data-i18n="hero.stat1.label">سنة خبرة</span></span></div><div class="stat"><strong>10</strong><span data-i18n="hero.stat2.label">مجالات خدمة رئيسية</span></div><div class="stat"><strong data-i18n="hero.stat3.num">حلول</strong><span data-i18n="hero.stat3.label">مخصصة لكل منشأة</span></div></div>
+
  </div>
  
+ <div class="hero-stats"><div class="stat"><strong><span data-i18n="hero.stat1.num">20+</span></strong><span><span data-i18n="hero.stat1.label">سنة خبرة</span></span></div><div class="stat"><strong>10</strong><span data-i18n="hero.stat2.label">مجالات خدمة رئيسية</span></div><div class="stat"><strong data-i18n="hero.stat3.num">حلول</strong><span data-i18n="hero.stat3.label">مخصصة لكل منشأة</span></div></div>
  <div class="hero-visual reveal">
 <div class="visual-card management-illustration-card">
 <div class="visual-topline"></div>
@@ -1102,43 +1110,9 @@ html[data-theme="light"].center-logo-card{
 </div></div></div>
 </div>
  </section>
- <section class="section alt-section" id="about">
- <div class="container two-col">
- 
-<div class="about-panel reveal">
- <span class="eyebrow" data-i18n="section.about">من نحن</span>
- <h2>منظومة متكاملة لإدارة وتشغيل الموارد البشرية للمنشآت</h2>
- <p>نحن منظومة متكاملة لإدارة وتشغيل الموارد البشرية للمنشآت، أعدنا تعريف مفهوم الموارد البشرية من الاعتماد على موظف واحد إلى إدارة مؤسسية متكاملة تضم كوادر متخصصة تغطي جميع أعمال الموارد البشرية عبر إدارات المنشأة وفروعها ومواقعها التشغيلية.</p>
- <p>إضافة إلى إدارة ومتابعة النزاعات العمالية وإجراءات المحاكم العمالية بالتعاون مع محامين مرخصين، بدءًا من تجهيز المستندات وحتى متابعة سير القضايا والإجراءات المرتبطة بها.</p>
- <p>جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية، بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها.</p>
- <div class="about-tags">
- <span>إدارة الموارد البشرية</span>
- <span>تشغيل قسم الموارد البشرية</span>
- <span>التطوير المؤسسي</span>
- <span>الاستشارات الإدارية</span>
- </div>
-</div>
 
-<div class="experience-card reveal"><span class="experience-number"><span id="experienceCounter">1</span></span><span class="experience-label" data-i18n="experience.label">سنة خبرة</span><p><span data-i18n="about.exp.copy">خبرة متنوعة في القطاعات الإدارية والمؤسسية.</span></p><div class="experience-line"></div><ul><li><span data-i18n="about.exp.li1">إدارة وتنظيم الموارد البشرية</span></li><li data-i18n="about.exp.li2">الإشراف على الأعمال والإجراءات الإدارية</li><li><span data-i18n="about.exp.li3">الاستشارات الإدارية للمنشآت</span></li><li><span data-i18n="about.exp.li4">تشغيل قسم الموارد البشرية</span></li></ul></div>
- </div>
- </section>
-<section class="section" id="hr-seo-intro">
- <div class="container">
- <div class="section-heading reveal">
- <span class="eyebrow">أسس المسار</span>
- <h2>خدمات الموارد البشرية والاستشارات الإدارية للشركات والمنشآت</h2>
- <p>
- تقدم أسس المسار خدمات الموارد البشرية، تشغيل موارد بشرية، إدارة الموارد البشرية،
- والاستشارات الإدارية للشركات والمنشآت، مع حلول عملية لتحسين الأداء،
- تنظيم الإجراءات، وتطوير كفاءة بيئة العمل.
- </p>
- </div>
- </div>
-</section>
-
-
-<section class="section" id="services">
- <div class="container">
+ <section class="section" id="services">
+ <div class="container services-layout">
  <div class="section-heading reveal">
  <span class="eyebrow">ما الذي يميزنا</span>
  <h2>خدمات متكاملة تساعد منشأتك على العمل بكفاءة ووضوح</h2>
@@ -1200,27 +1174,66 @@ html[data-theme="light"].center-logo-card{
  </div>
 </section>
 
-<section class="section booking-section" id="booking"><div class="container booking-grid"><div class="booking-copy reveal"><span class="eyebrow" data-i18n="section.booking">احجز استشارة</span><h2><span data-i18n="booking.title">ابدأ بخطوة بسيطة نحو تنظيم أفضل لمنشأتك</span></h2><p><span data-i18n="booking.copy">أرسل لنا بياناتك واحتياجك باختصار، وسنتواصل معك لتأكيد التفاصيل والموعد المناسب.</span></p><div class="booking-note"><strong><span data-i18n="booking.note.strong">متاح:</span></strong><span><span data-i18n="booking.note.copy">عقود سنوية ونصف سنوية حسب نطاق الخدمة.</span></span></div></div>
- <form class="contact-form reveal" id="bookingForm"><div class="form-row"><label><span data-i18n="form.name">الاسم</span><input type="text" name="name" placeholder="اكتب اسمك" data-i18n-placeholder="ph.name" required /></label><label><span data-i18n="form.phone">رقم <span data-i18n="contact.phone">الهاتف</span></span><input type="tel" name="phone" placeholder="05xxxxxxxx" data-i18n-placeholder="ph.phone" required /></label></div><label><span data-i18n="form.email"><span data-i18n="contact.email">البريد الإلكتروني</span></span><input type="email" name="email" placeholder="name@example.com" data-i18n-placeholder="ph.email" required /></label><label><span data-i18n="form.service">نوع الاستشارة</span><select name="service" required><option value="" data-i18n="opt.choose">اختر الخدمة</option><option data-i18n="opt.admin">استشارة إدارية</option><option data-i18n="opt.hr">موارد بشرية</option><option data-i18n="opt.administrative">تطوير إداري</option><option data-i18n="opt.property">تشغيل قسم الموارد البشرية</option><option data-i18n="opt.problems">معالجة مشكلات إدارية</option><option data-i18n="opt.other">أخرى</option></select></label><label><span data-i18n="form.message">كيف يمكننا مساعدتك؟</span><textarea name="message" rows="5" placeholder="اكتب نبذة مختصرة عن احتياجك" data-i18n-placeholder="ph.message" required></textarea></label>
-<button class="btn btn-primary btn-full" type="button" id="consultSubmitBtn">
- <span data-i18n="form.submit">إرسال طلب الاستشارة</span>
-</button>
-<div class="consult-success" id="consultSuccess" aria-live="polite">
- <strong>تم إرسال طلب الاستشارة بنجاح ✅</strong>
- <span>شكرًا لتواصلك معنا، سيقوم فريقنا بمراجعة طلبك والتواصل معك في أقرب وقت ممكن.</span>
-</div>
-<p class="form-status" id="formStatus" aria-live="polite"></p></form>
- </div></section>
- <section class="section alt-section" id="faq"><div class="container"><div class="section-heading reveal"><span class="eyebrow" data-i18n="section.faq">الأسئلة الشائعة</span><h2><span data-i18n="faq.title">إجابات سريعة على أكثر الأسئلة شيوعًا</span></h2></div><div class="faq-list">
- <details class="faq-item reveal"><summary><span data-i18n="faq.q1">كيف يمكنني حجز استشارة؟</span></summary><p><span data-i18n="faq.a1">يمكنك إرسال طلب الاستشارة من نموذج الحجز بالموقع أو التواصل معنا عبر البريد الإلكتروني، وسيتم الرد عليك لتأكيد التفاصيل والموعد المناسب.</span></p></details>
- <details class="faq-item reveal"><summary><span data-i18n="faq.q2">هل يوجد عقد سنوي؟</span></summary><p><span data-i18n="faq.a2">نعم، نوفر عقودًا سنوية ونصف سنوية حسب احتياجات المنشأة وطبيعة <span data-i18n="footer.services">الخدمات</span> المطلوبة.</span></p></details>
- <details class="faq-item reveal"><summary><span data-i18n="faq.q3">ما هي الخدمات التي تقدمونها؟</span></summary><p><span data-i18n="faq.a3">نقدم خدمات في الاستشارات الإدارية، الموارد البشرية، الإشراف على التطوير المؤسسي، عمليات تشغيل قسم الموارد البشرية، ومعالجة المشكلات الإدارية داخل المنشآت.</span></p></details>
- <details class="faq-item reveal"><summary><span data-i18n="faq.q4">هل يمكن تخصيص الخدمة حسب احتياج المنشأة؟</span></summary><p><span data-i18n="faq.a4">نعم، يتم تحديد نطاق الخدمة وفقًا لاحتياجات كل منشأة وطبيعة العمل بها للوصول إلى الحل الأنسب.</span></p></details>
- </div></div></section>
- <section class="section" id="contact"><div class="container contact-grid"><div class="contact-copy reveal"><span class="eyebrow" data-i18n="section.contact">تواصل معنا</span><h2><span data-i18n="contact.title">يسعدنا الاستماع إلى احتياجك</span></h2><p><span data-i18n="contact.copy">للاستفسارات أو طلب استشارة، تواصل معنا مباشرة عبر الهاتف أو البريد الإلكتروني.</span></p><div class="contact-list"><a role="link" aria-disabled="true" style="cursor:not-allowed"><span data-i18n="contact.phone2">الهاتف</span><strong dir="ltr">00000000000</strong></a><a href="mailto:info@ususalmassar.com"><span data-i18n="contact.email2">البريد الإلكتروني</span><strong dir="ltr">info@ususalmassar.com</strong></a></div></div><div class="contact-card reveal"><h3><span data-i18n="contact.card.title">استشارة تناسب احتياج منشأتك</span></h3><p><span data-i18n="contact.card.copy">يمكننا مساعدتك في تحديد نطاق العمل المناسب قبل بدء التعاقد.</span></p><div class="contact-card-actions"><a class="btn btn-primary" href="#booking"><span data-i18n="contact.card.cta">احجز الآن</span></a><a class="btn btn-whatsapp" role="link" aria-disabled="true" aria-label="واتساب / WhatsApp — 00000000000" title="واتساب غير متاح مؤقتًا / WhatsApp temporarily unavailable" style="cursor:not-allowed;opacity:.7"><span class="wa-icon">●</span><span data-i18n="contact.card.whatsapp">واتساب</span></a></div></div></div></section>
- 
+ <section class="section alt-section" id="about">
+ <div class="container two-col">
 
-<section class="section" id="ai-guide">
+<div class="about-panel reveal">
+ <span class="eyebrow" data-i18n="section.about">من نحن</span>
+ <h2>منظومة متكاملة لإدارة وتشغيل الموارد البشرية للمنشآت</h2>
+ <p>نحن منظومة متكاملة لإدارة وتشغيل الموارد البشرية للمنشآت، أعدنا تعريف مفهوم الموارد البشرية من الاعتماد على موظف واحد إلى إدارة مؤسسية متكاملة تضم كوادر متخصصة تغطي جميع أعمال الموارد البشرية عبر إدارات المنشأة وفروعها ومواقعها التشغيلية.</p>
+ <p>إضافة إلى إدارة ومتابعة النزاعات العمالية وإجراءات المحاكم العمالية بالتعاون مع محامين مرخصين، بدءًا من تجهيز المستندات وحتى متابعة سير القضايا والإجراءات المرتبطة بها.</p>
+ <p>جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية، بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها.</p>
+ <div class="about-tags">
+ <span>إدارة الموارد البشرية</span>
+ <span>تشغيل قسم الموارد البشرية</span>
+ <span>التطوير المؤسسي</span>
+ <span>الاستشارات الإدارية</span>
+ </div>
+</div>
+
+<div class="experience-card reveal"><span class="experience-number"><span id="experienceCounter">1</span></span><span class="experience-label" data-i18n="experience.label">سنة خبرة</span><p><span data-i18n="about.exp.copy">خبرة متنوعة في القطاعات الإدارية والمؤسسية.</span></p><div class="experience-line"></div><ul><li><span data-i18n="about.exp.li1">إدارة وتنظيم الموارد البشرية</span></li><li data-i18n="about.exp.li2">الإشراف على الأعمال والإجراءات الإدارية</li><li><span data-i18n="about.exp.li3">الاستشارات الإدارية للمنشآت</span></li><li><span data-i18n="about.exp.li4">تشغيل قسم الموارد البشرية</span></li></ul></div>
+ </div>
+ </section>
+
+ <section class="ykk-seo-section" id="management-consulting">
+ <div class="container">
+ <div class="ykk-seo-box">
+ <h2 data-ar="أسس المسار لكفاءات مُستدامة وإمتثال مُحكم..."
+ data-en="USUS ALMASSAR for Sustainable Competencies and Structured Compliance...">
+ أسس المسار لكفاءات مُستدامة وإمتثال مُحكم...
+ </h2>
+ <p data-ar="تقدم أسس المسار جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية، بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها."
+ data-en="Usus Almassar provides all human resources needs under one roof with regular field visits, strengthening compliance, improving operational efficiency, and enabling organizations to focus on business growth.">
+ تقدم أسس المسار جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية،
+ بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها.
+ </p>
+ <div class="ykk-seo-tags">
+ <span data-ar="منظومة متكاملة بدلاً من موظف واحد" data-en="An Integrated System Instead of a Single Employee">منظومة متكاملة بدلاً من موظف واحد</span>
+ <span data-ar="إدارة مركزية تغطي جميع الفروع والمواقع" data-en="Centralized Management Covering All Branches and Sites">إدارة مركزية تغطي جميع الفروع والمواقع</span>
+ <span data-ar="زيارات ميدانية دورية" data-en="Regular Field Visits">زيارات ميدانية دورية</span>
+ <span data-ar="إدارة تشغيلية وليست استشارية فقط" data-en="Operational Management, Not Just Consulting">إدارة تشغيلية وليست استشارية فقط</span>
+ <span data-ar="منظومة متكاملة تحت سقف واحد" data-en="A Complete System Under One Roof">منظومة متكاملة تحت سقف واحد</span>
+ <span data-ar="استمرارية الأعمال وتقليل الاعتماد على الأفراد" data-en="Business Continuity and Reduced Dependence on Individuals">استمرارية الأعمال وتقليل الاعتماد على الأفراد</span>
+ </div>
+ </div>
+ </div>
+</section>
+
+ <section class="section" id="hr-seo-intro">
+ <div class="container">
+ <div class="section-heading reveal">
+ <span class="eyebrow">أسس المسار</span>
+ <h2>خدمات الموارد البشرية والاستشارات الإدارية للشركات والمنشآت</h2>
+ <p>
+ تقدم أسس المسار خدمات الموارد البشرية، تشغيل موارد بشرية، إدارة الموارد البشرية،
+ والاستشارات الإدارية للشركات والمنشآت، مع حلول عملية لتحسين الأداء،
+ تنظيم الإجراءات، وتطوير كفاءة بيئة العمل.
+ </p>
+ </div>
+ </div>
+</section>
+
+ <section class="section" id="ai-guide">
  <div class="container">
  <div class="section-heading reveal">
  <span class="eyebrow">دليل الاستشارات الإدارية</span>
@@ -1231,6 +1244,26 @@ html[data-theme="light"].center-logo-card{
  </div>
 </section>
 
+ <section class="section booking-section" id="booking"><div class="container booking-grid"><div class="booking-copy reveal"><span class="eyebrow" data-i18n="section.booking">احجز استشارة</span><h2><span data-i18n="booking.title">ابدأ بخطوة بسيطة نحو تنظيم أفضل لمنشأتك</span></h2><p><span data-i18n="booking.copy">أرسل لنا بياناتك واحتياجك باختصار، وسنتواصل معك لتأكيد التفاصيل والموعد المناسب.</span></p><div class="booking-note"><strong><span data-i18n="booking.note.strong">متاح:</span></strong><span><span data-i18n="booking.note.copy">عقود سنوية ونصف سنوية حسب نطاق الخدمة.</span></span></div></div>
+ <form class="contact-form reveal" id="bookingForm"><div class="form-row"><label><span data-i18n="form.name">الاسم</span><input type="text" name="name" placeholder="اكتب اسمك" data-i18n-placeholder="ph.name" required /></label><label><span data-i18n="form.phone">رقم <span data-i18n="contact.phone">الهاتف</span></span><input type="tel" name="phone" placeholder="05xxxxxxxx" data-i18n-placeholder="ph.phone" required /></label></div><label><span data-i18n="form.email"><span data-i18n="contact.email">البريد الإلكتروني</span></span><input type="email" name="email" placeholder="name@example.com" data-i18n-placeholder="ph.email" required /></label><label><span data-i18n="form.service">نوع الاستشارة</span><select name="service" required><option value="" data-i18n="opt.choose">اختر الخدمة</option><option data-i18n="opt.admin">استشارة إدارية</option><option data-i18n="opt.hr">موارد بشرية</option><option data-i18n="opt.administrative">تطوير إداري</option><option data-i18n="opt.property">تشغيل قسم الموارد البشرية</option><option data-i18n="opt.problems">معالجة مشكلات إدارية</option><option data-i18n="opt.other">أخرى</option></select></label><label><span data-i18n="form.message">كيف يمكننا مساعدتك؟</span><textarea name="message" rows="5" placeholder="اكتب نبذة مختصرة عن احتياجك" data-i18n-placeholder="ph.message" required></textarea></label>
+<button class="btn btn-primary btn-full" type="button" id="consultSubmitBtn">
+ <span data-i18n="form.submit">إرسال طلب الاستشارة</span>
+</button>
+<div class="consult-success" id="consultSuccess" aria-live="polite">
+ <strong>تم إرسال طلب الاستشارة بنجاح ✅</strong>
+ <span>شكرًا لتواصلك معنا، سيقوم فريقنا بمراجعة طلبك والتواصل معك في أقرب وقت ممكن.</span>
+</div>
+<p class="form-status" id="formStatus" aria-live="polite"></p></form>
+ </div></section>
+
+ <section class="section alt-section" id="faq"><div class="container faq-layout"><div class="section-heading reveal"><span class="eyebrow" data-i18n="section.faq">الأسئلة الشائعة</span><h2><span data-i18n="faq.title">إجابات سريعة على أكثر الأسئلة شيوعًا</span></h2></div><div class="faq-list">
+ <details class="faq-item reveal"><summary><span data-i18n="faq.q1">كيف يمكنني حجز استشارة؟</span></summary><p><span data-i18n="faq.a1">يمكنك إرسال طلب الاستشارة من نموذج الحجز بالموقع أو التواصل معنا عبر البريد الإلكتروني، وسيتم الرد عليك لتأكيد التفاصيل والموعد المناسب.</span></p></details>
+ <details class="faq-item reveal"><summary><span data-i18n="faq.q2">هل يوجد عقد سنوي؟</span></summary><p><span data-i18n="faq.a2">نعم، نوفر عقودًا سنوية ونصف سنوية حسب احتياجات المنشأة وطبيعة <span data-i18n="footer.services">الخدمات</span> المطلوبة.</span></p></details>
+ <details class="faq-item reveal"><summary><span data-i18n="faq.q3">ما هي الخدمات التي تقدمونها؟</span></summary><p><span data-i18n="faq.a3">نقدم خدمات في الاستشارات الإدارية، الموارد البشرية، الإشراف على التطوير المؤسسي، عمليات تشغيل قسم الموارد البشرية، ومعالجة المشكلات الإدارية داخل المنشآت.</span></p></details>
+ <details class="faq-item reveal"><summary><span data-i18n="faq.q4">هل يمكن تخصيص الخدمة حسب احتياج المنشأة؟</span></summary><p><span data-i18n="faq.a4">نعم، يتم تحديد نطاق الخدمة وفقًا لاحتياجات كل منشأة وطبيعة العمل بها للوصول إلى الحل الأنسب.</span></p></details>
+ </div></div></section>
+
+ <section class="section" id="contact"><div class="container contact-grid"><div class="contact-copy reveal"><span class="eyebrow" data-i18n="section.contact">تواصل معنا</span><h2><span data-i18n="contact.title">يسعدنا الاستماع إلى احتياجك</span></h2><p><span data-i18n="contact.copy">للاستفسارات أو طلب استشارة، تواصل معنا مباشرة عبر الهاتف أو البريد الإلكتروني.</span></p><div class="contact-list"><a role="link" aria-disabled="true" style="cursor:not-allowed"><span data-i18n="contact.phone2">الهاتف</span><strong dir="ltr">00000000000</strong></a><a href="mailto:info@ususalmassar.com"><span data-i18n="contact.email2">البريد الإلكتروني</span><strong dir="ltr">info@ususalmassar.com</strong></a></div></div><div class="contact-card reveal"><h3><span data-i18n="contact.card.title">استشارة تناسب احتياج منشأتك</span></h3><p><span data-i18n="contact.card.copy">يمكننا مساعدتك في تحديد نطاق العمل المناسب قبل بدء التعاقد.</span></p><div class="contact-card-actions"><a class="btn btn-primary" href="#booking"><span data-i18n="contact.card.cta">احجز الآن</span></a><a class="btn btn-whatsapp" role="link" aria-disabled="true" aria-label="واتساب / WhatsApp — 00000000000" title="واتساب غير متاح مؤقتًا / WhatsApp temporarily unavailable" style="cursor:not-allowed;opacity:.7"><span class="wa-icon">●</span><span data-i18n="contact.card.whatsapp">واتساب</span></a></div></div></div></section>
 </main>
 
 
@@ -1292,29 +1325,7 @@ html[data-theme="light"].center-logo-card{
  </div>
 
  
-<section class="ykk-seo-section" id="management-consulting">
- <div class="container">
- <div class="ykk-seo-box">
- <h2 data-ar="أسس المسار لكفاءات مُستدامة وإمتثال مُحكم..."
- data-en="USUS ALMASSAR for Sustainable Competencies and Structured Compliance...">
- أسس المسار لكفاءات مُستدامة وإمتثال مُحكم...
- </h2>
- <p data-ar="تقدم أسس المسار جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية، بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها."
- data-en="Usus Almassar provides all human resources needs under one roof with regular field visits, strengthening compliance, improving operational efficiency, and enabling organizations to focus on business growth.">
- تقدم أسس المسار جميع احتياجات الموارد البشرية تحت سقف واحد مع زيارات ميدانية دورية،
- بما يعزز الامتثال ويرفع كفاءة التشغيل ويمنح المنشآت القدرة على التركيز على نمو أعمالها.
- </p>
- <div class="ykk-seo-tags">
- <span data-ar="منظومة متكاملة بدلاً من موظف واحد" data-en="An Integrated System Instead of a Single Employee">منظومة متكاملة بدلاً من موظف واحد</span>
- <span data-ar="إدارة مركزية تغطي جميع الفروع والمواقع" data-en="Centralized Management Covering All Branches and Sites">إدارة مركزية تغطي جميع الفروع والمواقع</span>
- <span data-ar="زيارات ميدانية دورية" data-en="Regular Field Visits">زيارات ميدانية دورية</span>
- <span data-ar="إدارة تشغيلية وليست استشارية فقط" data-en="Operational Management, Not Just Consulting">إدارة تشغيلية وليست استشارية فقط</span>
- <span data-ar="منظومة متكاملة تحت سقف واحد" data-en="A Complete System Under One Roof">منظومة متكاملة تحت سقف واحد</span>
- <span data-ar="استمرارية الأعمال وتقليل الاعتماد على الأفراد" data-en="Business Continuity and Reduced Dependence on Individuals">استمرارية الأعمال وتقليل الاعتماد على الأفراد</span>
- </div>
- </div>
- </div>
-</section>
+
 
 <footer class="site-footer"><div class="container footer-wrap"><div><strong data-i18n="footer.brand">أسس المسار</strong><p><span data-i18n="footer.copy">حلول إدارية متكاملة للمنشآت.</span></p></div><div class="footer-links"><a href="#home" data-i18n="footer.home">الرئيسية</a><a href="#services" data-i18n="footer.services2">الخدمات</a><a href="#contact" data-i18n="footer.contact">تواصل معنا</a></div><p class="copyright">© <span id="year"></span> <span data-i18n="footer.rights">جميع الحقوق محفوظة.</span></p></div></footer>
  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
