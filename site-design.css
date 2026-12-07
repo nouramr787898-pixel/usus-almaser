@@ -1,6 +1,6 @@
 /* The homepage uses a centered introduction, a single showcase band and an editorial services list. */
 .home-layout #home.hero {
-  padding-block: clamp(36px, 5vw, 72px) 0 !important;
+  padding-block: clamp(36px, 5vw, 72px) clamp(26px, 5vw, 68px) !important;
   background: radial-gradient(ellipse at 50% 12%, #782b3c, #380d18 72%);
 }
 
@@ -96,61 +96,91 @@
   color: #f2e9e5;
 }
 
-.home-layout .hero .management-illustration-card {
-  min-height: 0;
+.home-layout .hero .showcase {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
-  grid-template-areas: "image badge" "image copy";
-  align-items: center;
-  column-gap: clamp(16px, 5vw, 64px);
-  padding: clamp(18px, 4vw, 42px);
-  border-radius: 18px 18px 0 0;
-  background: #f8f0e8;
-  border: 1px solid #e3cda1;
+  grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
+  min-height: 380px;
+  overflow: hidden;
+  border: 1px solid #ba9965;
+  border-radius: clamp(14px, 2vw, 24px);
+  background: #fbf6ef;
   color: #501321;
+  box-shadow: 0 20px 52px #21081057;
 }
 
-.home-layout .management-illustration-card .visual-topline {
-  display: none;
-}
-
-.home-layout .management-illustration-card .visual-badge {
-  position: static;
-  grid-area: badge;
-  align-self: end;
-  justify-self: start;
-  margin: 0;
-  color: #651827;
-  background: #efe0cc;
-  border-color: #ae8a51;
-}
-
-.home-layout .management-illustration-card .management-illustration-wrap {
-  grid-area: image;
-  min-height: 0;
-  padding: 0;
-}
-
-.home-layout .management-illustration-card .management-illustration {
-  width: min(100%, 440px);
-  max-height: 290px;
-  object-fit: contain;
-}
-
-.home-layout .management-illustration-card .management-meta {
-  grid-area: copy;
-  align-self: start;
-  padding: 12px 0 0;
+.showcase-copy {
+  align-self: center;
+  padding: clamp(26px, 5vw, 66px);
   text-align: start;
 }
 
-.home-layout .management-illustration-card .management-meta h2 {
-  color: #501321 !important;
-  font-size: clamp(1.25rem, 2.5vw, 2.15rem);
+.showcase-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #714c29;
+  font-weight: 800;
+  font-size: .9rem;
 }
 
-.home-layout .management-illustration-card .management-meta p {
-  color: #634c53 !important;
+.showcase-label::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: #a67842;
+}
+
+.home-layout .showcase h2 {
+  margin-block: 16px 14px;
+  color: #501321 !important;
+  font-size: clamp(1.85rem, 4vw, 3.55rem);
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.home-layout .showcase p {
+  margin-block: 0 26px;
+  max-width: 43ch;
+  color: #654b53 !important;
+  font-size: clamp(1rem, 1.4vw, 1.14rem);
+  line-height: 1.8;
+}
+
+.showcase-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+  padding: 8px 16px;
+  border-radius: 7px;
+  background: #60182a;
+  color: #fff9f2 !important;
+  font-weight: 800;
+  transition: background-color .2s ease;
+}
+
+.showcase-link:hover {
+  background: #80283b;
+}
+
+html[dir="rtl"] .showcase-arrow {
+  transform: rotate(180deg);
+}
+
+.showcase-media {
+  position: relative;
+  min-width: 0;
+  min-height: 100%;
+  background: #d7b994;
+}
+
+.showcase-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .home-layout .services-layout,
@@ -286,13 +316,14 @@
     padding-block-start: 24px !important;
   }
 
-  .home-layout .hero .management-illustration-card {
+  .home-layout .hero .showcase {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "badge" "image" "copy";
+    min-height: 0;
   }
 
-  .home-layout .management-illustration-card .management-illustration {
-    max-height: 220px;
+  .showcase-media {
+    grid-row: 1;
+    aspect-ratio: 3 / 2;
   }
 
   .home-layout .services-layout,
