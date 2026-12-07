@@ -1025,7 +1025,7 @@ html[data-theme="light"].center-logo-card{
 </style>
 
 <link rel="stylesheet" href="layout.css">
-<link rel="stylesheet" href="site-design.css?v=3">
+<link rel="stylesheet" href="site-design.css?v=4">
 </head>
 <body class="home-layout">
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -1084,7 +1084,7 @@ html[data-theme="light"].center-logo-card{
  </div>
  
  <div class="hero-stats"><div class="stat"><strong><span data-i18n="hero.stat1.num">20+</span></strong><span><span data-i18n="hero.stat1.label">سنة خبرة</span></span></div><div class="stat"><strong>10</strong><span data-i18n="hero.stat2.label">مجالات خدمة رئيسية</span></div><div class="stat"><strong data-i18n="hero.stat3.num">حلول</strong><span data-i18n="hero.stat3.label">مخصصة لكل منشأة</span></div></div>
- <div class="showcase reveal">
+ <div class="showcase reveal" id="growth-showcase">
    <div class="showcase-copy">
      <span class="showcase-label" data-i18n="doctor.badge">إدارة • تخطيط • نمو</span>
      <h2 data-i18n="hero.card.title">رؤية إدارية تدعم نمو أعمالك</h2>
@@ -1093,8 +1093,8 @@ html[data-theme="light"].center-logo-card{
        <span data-i18n="hero.services">استكشف خدماتنا</span><span class="showcase-arrow" aria-hidden="true">→</span>
      </a>
    </div>
-   <div class="growth-scene" aria-hidden="true">
-     <div class="growth-board">
+   <div class="growth-scene">
+     <div class="growth-board" aria-hidden="true">
        <div class="growth-board-header">
          <span class="growth-mark"><i></i><i></i><i></i></span>
          <span class="growth-traces"><i></i><i></i></span>
@@ -1110,9 +1110,13 @@ html[data-theme="light"].center-logo-card{
        </div>
        <div class="growth-progress"></div>
      </div>
-     <div class="growth-orbit"></div>
-     <div class="growth-signal"><i></i><i></i><i></i></div>
-     <div class="growth-target"><i></i></div>
+     <div class="growth-orbit" aria-hidden="true"></div>
+     <div class="growth-signal" aria-hidden="true"><i></i><i></i><i></i></div>
+     <div class="growth-target" aria-hidden="true"><i></i></div>
+     <button class="growth-toggle" type="button" hidden>
+       <span data-i18n="hero.pauseMotion">إيقاف الحركة</span>
+       <span data-i18n="hero.playMotion" hidden>تشغيل الحركة</span>
+     </button>
    </div>
  </div>
 </div>
@@ -1389,7 +1393,7 @@ html[data-theme="light"].center-logo-card{
  "auth.signup":"إنشاء حساب","auth.login":"تسجيل الدخول",
  "brand.name":"أسس المسار",
  "brand.subtitle":"للاستشارات الإدارية",
- "hero.services":"استكشف خدماتنا","hero.book":"احجز استشارة","hero.whatsapp":"واتساب",
+ "hero.pauseMotion":"إيقاف الحركة","hero.playMotion":"تشغيل الحركة","hero.services":"استكشف خدماتنا","hero.book":"احجز استشارة","hero.whatsapp":"واتساب",
  "hero.stat3.num":"حلول",
  "doctor.badge":"إدارة • تخطيط • نمو",
  "section.about":"من نحن",
@@ -1448,7 +1452,7 @@ html[data-theme="light"].center-logo-card{
  "auth.signup":"Sign up","auth.login":"Log in",
  "brand.name":"Usus Almassar",
  "brand.subtitle":"Management Consulting",
- "hero.services":"Explore our services","hero.book":"Book a Consultation","hero.whatsapp":"WhatsApp",
+ "hero.pauseMotion":"Pause animation","hero.playMotion":"Play animation","hero.services":"Explore our services","hero.book":"Book a Consultation","hero.whatsapp":"WhatsApp",
  "hero.stat3.num":"Solutions",
  "doctor.badge":"Management • Planning • Growth",
  "section.about":"About Us",
@@ -1557,6 +1561,22 @@ html[data-theme="light"].center-logo-card{
  }, { threshold: 0.12 });
 
  reveals.forEach(el => revealObserver.observe(el));
+
+ const growthScene = document.querySelector('.growth-scene');
+ const growthToggle = growthScene.querySelector('.growth-toggle');
+ const [pauseLabel, playLabel] = growthToggle.querySelectorAll('span');
+
+ growthToggle.addEventListener('click', () => {
+   const paused = growthScene.classList.toggle('is-paused');
+   pauseLabel.hidden = paused;
+   playLabel.hidden = !paused;
+ });
+
+ const growthObserver = new IntersectionObserver(([entry]) => {
+   growthScene.classList.toggle('is-in-view', entry.intersectionRatio >= 0.18);
+ }, { threshold: 0.18 });
+ growthToggle.hidden = false;
+ growthObserver.observe(growthScene);
 
  const sectionObserver = new IntersectionObserver((entries) => {
  entries.forEach(entry => {
